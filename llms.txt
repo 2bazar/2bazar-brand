@@ -1,18 +1,18 @@
-# 2bazar.az Brand & Advertising System (v3.0.0 / Tokens v2.3.1 LOCKED)
+# 2bazar.az Brand & Advertising System (v3.1.0 / Tokens v2.4.0 LOCKED)
 
-> Public source of truth for AI agents, designers, copywriters, and developers creating 2bazar.az web UI, vertical Reels, TikToks, YouTube ads, scripts, and captions. Supersedes the older dark launch countdown look and the retired "Sizə gələn bazar" placeholder tagline for all video and social ads.
+> Public source of truth for AI agents, designers, copywriters, and developers creating 2bazar.az web UI, vertical Reels, TikToks, YouTube ads, scripts, and captions. Supersedes the older dark launch countdown look, sterile flat PDF boxes, and the retired "Sizə gələn bazar" placeholder tagline for all video and social ads.
 
 Base URL: https://www.2bazar.az/brand/
 
 ## Core Specifications
 
-- [BRAND_AND_ADVERTISING_GUIDELINES.md](/brand/BRAND_AND_ADVERTISING_GUIDELINES.md): Complete 18-section v3.0.0 brand identity, visual-first attention psychology, 3 worked storyboards, platform adaptation matrix, 15-step AI creative engine instructions, and Section 17 QC gate.
-- [DESIGN.md](/brand/DESIGN.md): Canonical design system spec in Google Labs DESIGN.md format with YAML front matter tokens.
-- [tokens.json](/brand/tokens.json): Machine-readable JSON tokens for 60% Warm Paper (#F7F5F0), 30% Calm Navy (#0D182C), at most 5% Sparing Gold (#F2C14E), Onest 400/500/600, and symmetric x = 540 layout.
-- [PALETTE.md](/brand/PALETTE.md): Locked color tokens, 60/30/<=5 visual volume ratios, and WCAG 2.1 contrast table.
-- [BRAND_VOICE.md](/brand/BRAND_VOICE.md): Natural spoken Baku Azerbaijani tone, permanent closing tagline, brand vs native modes, and copy bans.
-- [MOTION_COMPONENTS.md](/brand/MOTION_COMPONENTS.md): One Focal Point Law, Show-Only-When-Spoken Law, focal zoom, curtain wipes, and approved primitives.
-- [SKILL.md](/brand/SKILL.md): Portable v3.0.0 production skill for external AI agents covering brand mode and native organic Reel mode.
+- [BRAND_AND_ADVERTISING_GUIDELINES.md](/brand/BRAND_AND_ADVERTISING_GUIDELINES.md): Complete 18-section v3.1.0 brand identity, tactile materiality, Single-Gaze Motion Law, 6-Hook Matrix, 3 worked storyboards, platform adaptation matrix, 15-step AI creative engine instructions, and Section 17 QC gate.
+- [DESIGN.md](/brand/DESIGN.md): Canonical design system spec in Google Labs DESIGN.md format with YAML front matter tokens (v3.1.0 / v2.4.0).
+- [tokens.json](/brand/tokens.json): Machine-readable v2.4.0 JSON tokens for 60% Warm Paper (#F7F5F0), 30% Calm Navy (#0D182C), at most 5% Sparing Gold (#F2C14E), tactile elevation/rim/squircle/grain, Onest 400/500/600, and symmetric x = 540 layout.
+- [PALETTE.md](/brand/PALETTE.md): Locked color tokens, 60/30/<=5 visual volume ratios, tactile materiality, and WCAG 2.1 contrast table.
+- [BRAND_VOICE.md](/brand/BRAND_VOICE.md): Natural spoken Baku Azerbaijani tone, permanent closing tagline, brand vs native modes, 6-Hook Matrix, and copy bans.
+- [MOTION_COMPONENTS.md](/brand/MOTION_COMPONENTS.md): Single-Gaze Motion Law, Tactile Materiality, Show-Only-When-Spoken Law, focal zoom, curtain wipes, and approved primitives.
+- [SKILL.md](/brand/SKILL.md): Portable v3.1.0 production skill for external AI agents covering brand mode, native mode, tactile materiality, Single-Gaze Motion, and 6-Hook Matrix.
 
 ## Visual Companion & Brand Marks
 

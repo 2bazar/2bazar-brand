@@ -1,11 +1,11 @@
 # BRAND & ADVERTISING GUIDELINES
 
-**Version:** `3.0.0` (Canonical Creative & Advertising Doctrine, complementing `brand-kit/tokens.json` `v2.3.1 LOCKED`)  
+**Version:** `3.1.0` (Canonical Creative & Advertising Doctrine, complementing `brand-kit/tokens.json` `v2.4.0 LOCKED`)  
 **Brand:** `2bazar.az` (Baku, Azerbaijan)  
 **Launch Date:** `6 Fevral 2027` (`06.02.2027`)  
-**Scope:** Brand identity, visual rules, creative psychology, video advertising, copywriting, post-production, platform adaptation, and autonomous AI creative execution for `2bazar.az`.
+**Scope:** Brand identity, tactile materiality, creative psychology, Single-Gaze Motion Law, 6-Hook Matrix, video advertising, copywriting, post-production, platform adaptation, and autonomous AI creative execution for `2bazar.az`.
 
-> **Superseding Notice:** This `v3.0.0` document and `brand-kit/tokens.json` (`v2.3.1 LOCKED`) supersede earlier launch-countdown visual experiments, the retired `"Sizə gələn bazar"` placeholder tagline for video ads, asymmetric safe-box layouts, and any conflicting rules in legacy hook notes.
+> **Superseding Notice:** This `v3.1.0` document and `brand-kit/tokens.json` (`v2.4.0 LOCKED`) supersede earlier launch-countdown visual experiments, sterile flat zero-shadow PDF boxes, the retired `"Sizə gələn bazar"` placeholder tagline for video ads, asymmetric safe-box layouts, and any conflicting rules in legacy hook notes. All `v3.0.1` copy bans remain strictly enforced.
 
 ---
 
@@ -33,7 +33,7 @@
 - **Vision:** Make Baku's bazaar culture accessible from home with clear pricing, visual certainty before purchase, and genuine respect for local sellers.
 - **Core Values:**
   1. **Convenience:** Turning a half-day errand into a calm, minutes-long decision.
-  2. **Transparency:** Pre-negotiated fixed prices (`qiymət bəllidir`, `açıq qiymət`) and real in-hand photo verification before purchase.
+  2. **Transparency:** Pre-negotiated fixed prices (`bazarlıq yoxdur`, showing plain `₼` figures only when a real verified seller quote exists) and real in-hand photo verification before purchase.
   3. **Accessibility:** Serving Baku in `AZ / EN / RU` without requiring insider bargaining skills.
   4. **Modernization:** Bringing architectural clarity and digital reliability to everyday bazaar shopping.
   5. **Respect for Traditional Baku Sellers:** Traditional bazaar vendors are partners and craftspeople, never punchlines. Never mock, demean, or embarrass real stall owners.
@@ -102,21 +102,24 @@
 - **Emotional Intensity & Humor:** Restrained, grounded warmth. Dry observational humor about weekend errands is welcome; slapstick, sarcasm, or mocking bazaar vendors is strictly forbidden.
 
 ### Approved Natural Baku Vocabulary
-- `xırda əşya`, `bütün gün`, `qapına gəlir`, `şəklini göstər`, `bəyənsən, alırıq`, `açıq qiymət`, `qiymət bəllidir`, `bazarlıq yoxdur`, `şənbə qaldı sənə`, `əliboş qayıtmaq`, `"Şəklini aldım, indi baxıram."`, `"Buna oxşar termos"`.
+- `xırda əşya`, `bütün gün`, `qapına gəlir`, `şəklini göstər`, `bəyənsən, alırıq`, `bazarlıq yoxdur`, `şənbə qaldı sənə`, `əliboş qayıtmaq`, `"Şəklini aldım, indi baxıram."`, `"Buna oxşar termos"`, `"Bax, uyğundur?"`.
 
 ### Hard Copy & Punctuation Bans
 1. **ZERO Banned Separator Characters:** Never use middle dot (`U+00B7`), bullet (`U+2022`), pipe character, em-dash (`U+2014`), or en-dash (`U+2013`) in rendered video strings, UI labels, cards, or social captions. Separate distinct pieces of information with clean line breaks, tonal hierarchy, generous horizontal spacing, or natural phrasing. (Programmatically enforced by `AdPrimitives.assertNoMiddleDot`.)
 2. **ZERO Turkish Leaks:** Never use Turkish spellings or phrasing where natural Baku Azerbaijani differs (always use `yaxın` not `yakın`, `indidən` not `şimdiden`, `qapına gəlir` not `qapına çıxır`).
 3. **ZERO Stiff Corporate or Translated Jargon:**
    - Banned: `razılaşdırılmış`, `razılaşdırılıb`, `tez bir zamanda`, `məhsul` (in casual spoken Reels), `sürətli`, `rahat nəfəs alırsan`, `innovativ platforma`, `unikal fürsət`, `məcburiyyətin yoxdur`, `təsdiqləyəndə alınır`.
-4. **ZERO Logo-Swap Boasts:** Never write generic claims any competitor could steal (`ən yaxşı`, `ən sürətli`, `nömrə bir`, `müştərilər bizi sevir`).
-5. **ZERO Fabricated Data or Pushy Urgency:** No fake countdown urgency, no unpolled survey percentages (never cite unverified `85/15` stats as factual claims in live ads), no invented AZN prices, and no unverified delivery-time promises.
+4. **ZERO AI-Sounding Price Labels (`v3.0.1 LOCKED`):**
+   - Banned (case-insensitive, enforced by `AdPrimitives.assertNoBannedPriceLabels`): `Açıq qiymət`, `Şəffaf qiymət`, `Dəqiq qiymət`, `Sabit qiymət`, `Təsdiqlənmiş qiymət`, and any AI-sounding badge use of `Qiymət bəlli`.
+   - **Approval card / UI demo rule:** If a real verified seller quote exists, show ONLY the plain number + `₼` (zero label). If no verified price exists yet, **omit the price line completely** (show just the item name like `Paslanmayan termos (1L)` or `Qranit qazan`, or plain human chat wording like `Bax, uyğundur?`). Never invent a price and never fill the slot with a corporate buzzword.
+5. **ZERO Logo-Swap Boasts:** Never write generic claims any competitor could steal (`ən yaxşı`, `ən sürətli`, `nömrə bir`, `müştərilər bizi sevir`).
+6. **ZERO Fabricated Data or Pushy Urgency:** No fake countdown urgency, no unpolled survey percentages (never cite unverified `85/15` stats as factual claims in live ads), no invented AZN prices, and no unverified delivery-time promises.
 
 ---
 
 ## 4. VISUAL IDENTITY RULES
 
-Authoritative machine-readable tokens live in `brand-kit/tokens.json` (`v2.3.1 LOCKED`) and verified contrast tables in `brand-kit/PALETTE.md`. Never hardcode hex values when building with `ad-engine/`.
+Authoritative machine-readable tokens live in `brand-kit/tokens.json` (`v2.4.0 LOCKED`) and verified contrast tables in `brand-kit/PALETTE.md`. Never hardcode hex values when building with `ad-engine/`.
 
 ### The `60 / 30 / <= 5` Color Balance
 - **~60% Warm Paper (Primary Lead Surface):**
@@ -150,9 +153,9 @@ Authoritative machine-readable tokens live in `brand-kit/tokens.json` (`v2.3.1 L
   - Live-Action Wardrobe & Packaging: **Small and restrained** on a dark-navy courier jacket/cap and on crisp white delivery boxes tied with a matte navy ribbon. Never oversized billboard branding.
 - **Wordmark:** Always lowercase **`2bazar.az`**.
 
-### Backgrounds, Photography, Video Aesthetics & Transitions
-- **Architectural Flatness:** Matte canvases with whisper-thin `1 px` orbital hairlines (`OrbitalBackdrop`). Zero radial glow blobs, zero drop shadows, zero heavy SaaS pill borders.
-- **Real Photography:** Use real in-hand Baku bazaar photos (`sample_pan_bazaar.jpg`, `sample_termos_bazaar.jpg`, `sample_powerbank_bazaar.jpg`, `sample_teapot_bazaar.jpg`). In live ads featuring the two-sided chat flow, use **two distinct real photographs** (customer's home/reference photo vs rep's wider in-hand bazaar aisle photo) whenever possible.
+### Backgrounds, Tactile Materiality, Photography & Transitions (`v3.1.0`)
+- **Tactile "Candy" Materiality (Replaces Old Flat-Box Rule):** Zero harsh black drop shadows, muddy blurs, or neon glows. USE restrained Apple/Stripe-inspired tactile craft: 2-pass navy-tinted ambient elevation (`elevation.ambientShadowLight` / `ambientShadowDark`), `1 px` top specular rim catch-light (`rimHighlight.light` at `0.65-0.80` `#FFFFFF` on cardstock, `rimHighlight.dark` at `0.10-0.14` `#F2EFE9` on slate), continuous nested squircle radii (`innerRadius = max(4, outerRadius - padding)`, e.g. `28 px` outer card, `12 px` padding, `16 px` inner photo), subtle `1.2-2.0%` monochrome cotton/slate tactile surface grain (`texture.grainOpacity`), tactile press/rebound depth (`0.96` compression scale + restrained `goldChampagne` confirmation sheen sweep on `Təsdiqləndi ✓`), and whisper-thin `1 px` orbital hairlines (`OrbitalBackdrop`).
+- **Appetizing Macro Photography:** Use appetizing, high-micro-contrast real in-hand Baku bazaar photos (`sample_pan_bazaar.jpg`, `sample_termos_bazaar.jpg`, `sample_powerbank_bazaar.jpg`, `sample_teapot_bazaar.jpg`). In live ads featuring the two-sided chat flow, use **two distinct real photographs** (customer's home/reference photo vs rep's wider in-hand bazaar aisle photo) whenever possible.
 - **Lighting Aesthetics:** Warm golden-hour practical apartment lighting (`3800 K` to `4500 K`) for relief/home scenes versus realistic overcast or shaded bazaar aisle light for tension scenes.
 - **Surface Transitions (Strict):** **BAN linear RGB alpha crossfades** between Warm Paper (`#F7F5F0`) and Calm Navy (`#0D182C`) because mid-blend frames turn muddy gray. Use ONLY `drawCurtainWipe` (`cubic-bezier(0.22, 1, 0.36, 1)`), beat-synced hard cuts, or live-action match-cuts (closing door, whip-pan, or right-swipe match-cut from bazaar aisle to apartment door).
 - **Motion & Icons:** Mechanical split-flap tiles (`FlipCard`, inspired by the live `2bazar.az` launch countdown), damped springs (`dampingRatio 0.74` to `0.82`), thin-stroke `1.75` to `2 px` UI icons ONLY (`SearchIcon`, `CameraIcon`, `SendIcon`, `CheckIcon`). Ban programmer clipart (cartoon doors, zig-zags, hollow loading boxes, floating air brackets, cartoon clocks, padlock bags).
@@ -197,11 +200,26 @@ Every concept must pass the **Scroll-Stop Test** before a single frame is produc
 - **Anticipation & Closure:** Watching the real two-sided photo approval flow resolve from `Axtarılır...` to `Təsdiqləndi`.
 - **Ethical Boundary:** Zero misleading claims, zero artificial scarcity, zero fabricated stats, zero exaggerated delivery promises.
 
-### 6.5 Locked UX & Choreography Laws
-1. **One Focal Point Law:** At any instant, EXACTLY ONE primary element moves or transitions while surrounding layout stays calmly anchored.
-2. **Show-Only-When-Spoken Law:** Elements, numbers, labels, buttons, rows, and secondary lines remain completely hidden (`opacity: 0`, NOT dimmed spoilers) until the exact spoken cue referencing them. Frame `0.000 s` active hook is the sole exception.
-3. **Hook-First Frame 0 Law:** Frame `0.000 s` must open directly on the active visual hook and question. Never open on a blank card, a lone `0`, or a brand logo.
-4. **Focal Zoom & Pop-Forward Emphasis:** When naming a specific item, status, or button, guide the eye with a controlled `1.06` to `1.08x` push-in (up to `1.12x` max) and/or a tactile `0.92 -> 1.03 -> 1.0` spring hop strictly bounded inside safe zones.
+### 6.5 Locked UX, Single-Gaze Motion & Choreography Laws (`v3.1.0`)
+1. **Single-Gaze Motion Law (Supersedes Split-Zone Layouts):** The exact element currently spoken is the **only** element allowed to move AND must occupy the viewer's active gaze zone. **NEVER** animate a dot grid or secondary graphic in one zone while expecting viewers to read static hook text in another (if the hook is a question, the question itself fills the gaze zone and animates directly).
+2. **Zero Dead Finished-State Holds:** Once a motion or reveal settles, transition to the next eye anchor within `<= 120 ms` or cut immediately. Never let a finished card or counter sit idle while narration moves on.
+3. **One Focal Point Law:** At any instant, EXACTLY ONE primary element moves or transitions while surrounding layout stays calmly anchored.
+4. **Show-Only-When-Spoken Law:** Elements, numbers, labels, buttons, rows, and secondary lines remain completely hidden (`opacity: 0`, NOT dimmed spoilers) until the exact spoken cue referencing them. Frame `0.000 s` active hook is the sole exception.
+5. **Hook-First Frame 0 Law:** Frame `0.000 s` must open directly on the active visual hook. Never open on a blank card, a lone `0`, or a brand logo.
+6. **Focal Zoom & Tactile Pop-Forward Emphasis:** When naming a specific item, status, or button, guide the eye with a controlled `1.06` to `1.08x` push-in (up to `1.12x` max), tactile `0.96` press compression + spring rebound, and/or a `0.92 -> 1.03 -> 1.0` spring hop strictly bounded inside safe zones.
+
+### 6.6 6-Hook Architecture Matrix & Real Retention Diagnostic (`v3.1.0`)
+- **First Real Reel Baseline (Observed):** `1,592` views, `28` likes, `4` new followers, `47.2%` skip rate, `100% -> 73%` drop in second 1 (`0-1 s`), `73% -> 58%` by second 3 (`1-3 s`). Every new Reel rotates and tests one of 6 explicit Frame `0.000 s` `hook_type` architectures:
+  1. **`tactile_candy_object` (Tactile / "Candy" Object Hook):** Lush macro product or tactile squircle card compressing, snapping, or revealing physical texture on Frame `0.000 s`.
+  2. **`question_only_hero` (Question-Only Hero Hook):** Single oversized question filling the gaze zone alone with word-by-word kinetic entrance and zero competing dots or charts.
+  3. **`in_medias_res_action` (In-Medias-Res Action Hook):** Starts mid-action at peak tension (door closing, thumb hovering over `İmtina` vs `Təsdiqlə`, car keys hitting a wooden shelf).
+  4. **`contrarian_pattern_break` (Contrarian / Pattern-Break Hook):** Flips a familiar Baku belief in one punchy visual and spoken beat.
+  5. **`visual_contrast_before_after` (Visual Contrast / Before-After Hook):** Heavy time block or errand weight compressing into calm light inside second 1.
+  6. **`curiosity_loop` (Curiosity-Loop Hook):** Real object or finished result shown partially unexplained, pulling viewers to stay for the "how".
+- **Manual Analytics Log Schema (`content-loop/analytics_log.csv`, lightweight manual CSV tracking only, NOT an automated posting bot):** Track `hook_type`, `hold_1s_pct`, `hold_3s_pct`, and `skip_rate_pct` alongside views/likes/sends/saves, and diagnose drops directly:
+  - **Low `hold_1s_pct` (near or below our `73%` baseline):** Fix Frame `0.000 s` visual desire, hook magnetism, and opening sound punch.
+  - **Steep `1s -> 3s` drop:** Fix split-gaze handoffs, dead holds (`> 120 ms`), or slow setup.
+  - **Post-`3s` drop:** Cut fluff, tighten `1.5-3.0 s` micro-shifts, and strengthen payoff tension.
 
 ---
 
@@ -329,7 +347,7 @@ All three concepts below explore the same core theme (**"saving time"**) through
 | `0.0-2.5 s` | **Frame `0.000 s` active hook** on Warm Paper `#F7F5F0`: headline `1 qazan üçün 5 saat?` centered at `x = 540` above `TimelineRuler` dragging from `09:00` to `14:00`. | On-screen: `1 qazan üçün 5 saat?` / VO: `"Bir qazan üçün beş saat gedir."` *(Five hours gone for one pot.)* | Crisp mechanical click on Frame 0; zero logo, zero brand name. |
 | `2.5-6.0 s` | `drawCurtainWipe` into Calm Navy `#0D182C`. `HairlineDirectory` hops across 3 rows (`Sıra 1`, `Sıra 4`, `Sıra 9`), then transitions cleanly to `SearchStateBar` typing `Qranit qazan` -> `0 nəticə`. | VO: `"Sıra gəzirsən, axtarırsan, yoxdur."` *(You walk aisles, you search, it's not there.)* | Ascending `+-1 frame` detent clicks on 3 hops; soft low thud on `0 nəticə`. |
 | `6.0-11.0 s` | `drawCurtainWipe` back to Warm Paper. `LiveChatApprovalCard` (lowercase `2bazar.az` header, quiet and unannounced) opens directly on the 4-tile real-photo gallery. Tile 1 selects `sample_pan_bazaar.jpg` (Note: swap customer upload tile with a distinct home-kitchen reference photo before live publish). Right-aligned `#15243E` customer bubble sends. | VO: `"Şəklini göndərirsən."` *(You send a photo.)* | Subtle shutter click on select, crisp pop on send; `1.07x` focal push-in on card. |
-| `11.0-15.5 s` | Left-aligned `#EFECE5` rep bubble (`"Şəklini aldım, indi baxıram."`) -> center hairline pill pulses `Axtarılır...` -> flips to `6 dəq sonra`. Viewport scrolls smoothly upward; left-aligned approval card slides in with real in-hand bazaar photo + `Qranit qazan` + `Açıq qiymət` (no fake AZN price). | VO: `"Real şəkli və açıq qiyməti gəlir."` *(A real photo and open price arrive.)* | Soft tick on `6 dəq sonra`; zero green anywhere. |
+| `11.0-15.5 s` | Left-aligned `#EFECE5` rep bubble (`"Şəklini aldım, indi baxıram."`) -> center hairline pill pulses `Axtarılır...` -> flips to `6 dəq sonra`. Viewport scrolls smoothly upward; left-aligned approval card slides in with real in-hand bazaar photo + `Qranit qazan` (omit the price line completely unless a real verified seller quote exists; if verified, show only the plain number + `₼`). | VO: `"Real şəkli və qiyməti gəlir."` *(A real photo and its price arrive.)* | Soft tick on `6 dəq sonra`; zero green anywhere. |
 | `15.5-18.2 s` | Tactile tap detent on `Təsdiqlə` -> settles to `Təsdiqləndi` with tiny `#F2C14E` check dot. Card clears cleanly to Warm Paper relief beat: `Şənbə qaldı sənə.` | VO: `"Bəyənsən, alırıq. Şənbə qaldı sənə."` *(If you like it, we buy it. Saturday stays yours.)* | Crisp confirmation chime; acoustic stem enters gently. |
 | `18.2-19.0 s` | Clean `~0.8 s` hold on Warm Paper relief line for natural loop back to Frame `0.000 s`. **NO `6 Fevral 2027`, NO `PermanentEndCard`.** | *(No VO)* / `caption.txt` includes `PINNED_COMMENT: 2bazar.az 6 Fevral 2027 tarixində Bakıda açılır.` | 100% `native` mode compliance. |
 
@@ -363,7 +381,7 @@ All three concepts below explore the same core theme (**"saving time"**) through
 | **TikTok** | `9:16` (`1080x1920`, `16-24 s`) | **`native` priority** | Instant Frame 0 Baku tension, zero ad-feel, zero spoken pitch, loop cleanly on relief, whisper-light pinned comment. |
 | **YouTube Shorts** | `9:16` (`1080x1920`, `18-30 s`) | `native` or `brand` | Front-load visual proof within `2.0 s`; sound-on clarity with full burned-in Baku AZ captions. |
 | **YouTube Ads** | `16:9` (`1920x1080`, `24-30 fps`) | `brand` | **First `5.0 s` skip rule:** deliver hook + clear visual context before Skip appears. **NEVER pillarbox a `9:16` vertical video.** Reframe natively for `16:9`. |
-| **Website Banners (`2bazar.az` / `news.2bazar.az`)** | Responsive landscape | `brand` | Warm Paper or Calm Navy matte ground, `Source Sans 3` web parity, crisp awning badge, zero drop shadows or glow blobs. |
+| **Website Banners (`2bazar.az` / `news.2bazar.az`)** | Responsive landscape | `brand` | Warm Paper or Calm Navy tactile surface (`1-2%` grain, restrained navy ambient shadow, `1 px` top rim light), `Source Sans 3` web parity, crisp awning badge, zero harsh black drop shadows or neon glows. |
 | **OG / WhatsApp Share Cards** | `1200x630` PNG | `brand` | Calm Navy `#0D182C` or Warm Paper `#F7F5F0`, symmetric lockup, lowercase `2bazar.az`, zero middle dots or em-dashes. |
 
 ---
@@ -372,9 +390,9 @@ All three concepts below explore the same core theme (**"saving time"**) through
 
 | Category | Rules & Elements |
 |---|---|
-| **MANDATORY (Always Enforce)** | Lowercase `2bazar.az` wordmark; `60 / 30 / <= 5` Warm Paper / Calm Navy / Sparing Gold balance; `Onest 400 / 500 / 600` (video) or `Source Sans 3` (web); symmetric `x = 540 px` (`130 px` equal margins, `Y: 280..1250 px`); One Focal Point & Show-Only-When-Spoken laws; natural spoken Baku AZ passing the read-aloud test; real in-hand product proof; `drawCurtainWipe` or hard beat cuts between Paper and Navy; `-14.00 LUFS` / `< -1.0 dBTP`; `PermanentEndCard` in `brand` mode; honest verified facts only. |
-| **FLEXIBLE (Creative Levers)** | Choice between live-action film, editorial hybrid UI, or sound-led cinematic pacing; `mode: "brand"` vs `mode: "native"` based on goal; `sən` (relatable Reels) vs `siz` (courier/support/formal); duration (`12` to `30 s` vertical, `15` to `30 s` `16:9`); item examples from `Elektronika` or everyday non-grocery home/kitchen goods; music silence placement (`0.35` to `0.45 s`). |
-| **FORBIDDEN (Instant Reject)** | Middle dot (`U+00B7`), bullet (`U+2022`), pipe character, em-dash (`U+2014`), en-dash (`U+2013`) in rendered copy/UI/captions; red/green/orange/teal/purple UI; mustard `#8A6518` or pale gold text on Warm Paper; glaring `#FFFFFF` text on dark navy; `Onest 700/800/900` sentences; linear RGB crossfade between Paper and Navy; asymmetric safe-box centering; drop shadows, glow blobs, clipart; mocking bazaar sellers; fruit/supermarket imagery; `bazar Uşağı` mascot reliance; retired `"Sizə gələn bazar"` in new video ads; fake `%` stats (`85/15` claims), invented AZN prices, or unverified delivery times; non-commercial free-tier AI voices or multi-account rotation; pillarboxed `9:16` on YouTube `16:9`; AI hand/rib glitches. |
+| **MANDATORY (Always Enforce)** | Lowercase `2bazar.az` wordmark; `60 / 30 / <= 5` Warm Paper / Calm Navy / Sparing Gold balance; tactile materiality (`2-pass` navy ambient shadow, `1 px` top specular rim light, nested squircle radii, `1-2%` cotton/slate grain, tactile press/rebound); `Onest 400 / 500 / 600` (video) or `Source Sans 3` (web); symmetric `x = 540 px` (`130 px` equal margins, `Y: 280..1250 px`); Single-Gaze Motion Law (`<= 120 ms` handoffs, zero split-gaze), One Focal Point & Show-Only-When-Spoken laws; named `hook_type` from the 6-Hook Matrix; natural spoken Baku AZ passing the read-aloud test and `v3.0.1` copy guard; appetizing real in-hand product proof; `drawCurtainWipe` or hard beat cuts between Paper and Navy; `-14.00 LUFS` / `< -1.0 dBTP`; `PermanentEndCard` in `brand` mode; honest verified facts only. |
+| **FLEXIBLE (Creative Levers)** | Choice among the 6 `hook_type` architectures; live-action film, tactile hybrid UI, or sound-led cinematic pacing; `mode: "brand"` vs `mode: "native"` based on goal; `sən` (relatable Reels) vs `siz` (courier/support/formal); duration (`12` to `30 s` vertical, `15` to `30 s` `16:9`); item examples from `Elektronika` or everyday non-grocery home/kitchen goods; music silence placement (`0.35` to `0.45 s`). |
+| **FORBIDDEN (Instant Reject)** | Middle dot (`U+00B7`), bullet (`U+2022`), pipe character, em-dash (`U+2014`), en-dash (`U+2013`) in rendered copy/UI/captions; AI-sounding price labels (`Açıq qiymət`, `Şəffaf qiymət`, `Dəqiq qiymət`, `Sabit qiymət`, `Təsdiqlənmiş qiymət`, badge `Qiymət bəlli`: on approval cards show only plain number + `₼` when verified, or omit the price line completely); red/green/orange/teal/purple UI; mustard `#8A6518` or pale gold text on Warm Paper; glaring `#FFFFFF` text on dark navy; `Onest 700/800/900` sentences; linear RGB crossfade between Paper and Navy; asymmetric safe-box centering; sterile flat PDF boxes, harsh pure-black drop shadows, muddy blurs, neon glows, clipart; split-gaze competing animations or dead holds `> 120 ms`; mocking bazaar sellers; fruit/supermarket imagery; `bazar Uşağı` mascot reliance; retired `"Sizə gələn bazar"` in new video ads; fake `%` stats (`85/15` claims), invented AZN prices, or unverified delivery times; non-commercial free-tier AI voices or multi-account rotation; pillarboxed `9:16` on YouTube `16:9`; AI hand/rib glitches. |
 
 ---
 
@@ -382,22 +400,22 @@ All three concepts below explore the same core theme (**"saving time"**) through
 
 When given a 1-line request such as `"Create an advertisement for 2bazar.az about [topic]"`, any AI system MUST execute this exact 15-step sequence:
 
-1. **Load Canonical Sources:** Read `brand-kit/tokens.json` (`v2.3.1`), `brand-kit/BRAND_AND_ADVERTISING_GUIDELINES.md` (`v3.0.0`), `DESIGN.md`, and `brand-kit/BRAND_VOICE.md`.
+1. **Load Canonical Sources:** Read `brand-kit/tokens.json` (`v2.4.0`), `brand-kit/BRAND_AND_ADVERTISING_GUIDELINES.md` (`v3.1.0`), `DESIGN.md`, and `brand-kit/BRAND_VOICE.md`.
 2. **Auto-Select Mode:** Choose `mode: "native"` whenever the prompt asks for a viral Reel, TikTok, organic reach, story-first, or no-ad-feel; otherwise choose `mode: "brand"` (launch, pinned, paid ad, brand film).
 3. **Lock Target Platform & Aspect:** Confirm `9:16`, `4:5`, or `16:9` (never pillarbox `9:16` into `16:9`).
 4. **Run Fact Integrity Gate:** Verify every product category, date (`6 Fevral 2027`), offer (`Açılış günü ilk sifarişə pulsuz çatdırılma`), and contact detail against Section 1. Reject any invented AZN price, fake `%` stat, or unverified delivery promise.
-5. **Select Visual-First Concept:** Pass the Scroll-Stop Test (Section 6). Choose a human, tactile, or hybrid visual hook that works even on mute.
+5. **Select `hook_type` & Visual-First Concept:** Name the explicit `hook_type` from the 6-Hook Matrix (Section 6.6: `tactile_candy_object`, `question_only_hero`, `in_medias_res_action`, `contrarian_pattern_break`, `visual_contrast_before_after`, or `curiosity_loop`) and pass the Scroll-Stop Test on mute.
 6. **Map 5-Part Arc:** Structure Hook (`0-2 s`) -> Problem -> Transformation -> Emotional Conclusion -> Brand Ending (`brand` mode only; omit in `native`).
-7. **Draft Lean Baku AZ Script:** Keep `<= 2.2` to `2.7` words/sec, consistent `sən` or `siz`, natural read-aloud rhythm, zero Turkish leaks, zero corporate jargon, zero banned separators.
+7. **Draft Lean Baku AZ Script:** Keep `<= 2.2` to `2.7` words/sec, consistent `sən` or `siz`, natural read-aloud rhythm, zero Turkish leaks, zero corporate jargon, zero banned separators, and pass the `v3.0.1` banned price-label guard.
 8. **Verify Visual Non-Redundancy:** Cut any voiceover phrase that merely describes what the viewer already sees on screen.
-9. **Specify Choreography & Transitions:** Apply One Focal Point Law, Show-Only-When-Spoken Law, Frame `0.000 s` active hook, `1.06` to `1.08x` focal zoom, and `drawCurtainWipe` / beat hard cuts (zero linear RGB crossfades).
-10. **Enforce Symmetric Layout & Color Balance:** Verify `60 / 30 / <= 5` Warm Paper / Calm Navy / Sparing Gold, `Onest 400 / 500 / 600`, `x = 540 px` centering, `130 px` equal margins, `Y: 280..1250 px` safe zone.
+9. **Specify Single-Gaze Choreography & Transitions:** Apply Single-Gaze Motion Law (only the spoken element moves inside the active gaze zone; zero split-gaze dot grids; `<= 120 ms` handoffs), One Focal Point Law, Show-Only-When-Spoken Law, Frame `0.000 s` active hook, `1.06` to `1.08x` focal zoom, tactile `0.96` press/rebound, and `drawCurtainWipe` / beat hard cuts (zero linear RGB crossfades).
+10. **Enforce Tactile Materiality, Symmetric Layout & Color Balance:** Verify `60 / 30 / <= 5` Warm Paper / Calm Navy / Sparing Gold, 2-pass navy ambient elevation, `1 px` top specular rim light, nested squircle radii, `1-2%` cotton/slate grain (never sterile flat boxes), `Onest 400 / 500 / 600`, `x = 540 px` centering, `130 px` equal margins, `Y: 280..1250 px` safe zone.
 11. **Plan Audio & Licensing:** Specify commercial-safe voice source (or silent/acoustic-led), `stem3_act3_cello_violin_80bpm.mp3` at `1.0x`, `0.35` to `0.45 s` silence pocket, `+-1 frame` foley sync, `-14.00 LUFS` / `< -1.0 dBTP`.
 12. **Declare Automated vs External NLE Handoff:** Explicitly list which steps are automated in `ad-engine/` + `FFmpeg` and which require external NLE/human finishing (grading, rotoscoping, logo tracking, phone-speaker audition).
 13. **Draft `caption.txt`:** Natural Baku AZ, zero banned separators, max 5 diacritic-free tags (`#baki #azerbaycan #bazar #alisveris #2bazar`), `IG Auto-Captions: OFF`. In `mode: "native"`, add a single calm `PINNED_COMMENT:` line.
 14. **Run Section 17 QC Gate:** Score every single Pass/Fail check; fix any failure before presenting output.
 15. **Deliver Standardized Output Contract:** Output must always include:
-    - Mode, platform, aspect ratio, and target duration
+    - Mode, chosen `hook_type`, platform, aspect ratio, and target duration
     - Complete scene-by-scene storyboard table (Time, Visual/Camera, On-Screen/VO, Audio/Transition)
     - Clean Baku AZ + English translation script
     - External NLE / human handoff list
@@ -412,11 +430,11 @@ Every ad must score **PASS** across all six gates before delivery or publication
 
 | Gate | Pass Criteria | Fail Trigger |
 |---|---|---|
-| **1. Attention** | Passes Scroll-Stop Test; Frame `0.000 s` opens on active visual/tactile hook; deliberate micro-shift every `1.5` to `3.0 s`; works on mute. | Logo intro, static text wall, dragging hold, or boring brochure opener. |
-| **2. Clarity** | One focal point per beat; `5` to `8` words max per caption beat; instant understanding of problem and relief. | Crowded screen, lingering ghost lines, or cluttered multi-column UI. |
-| **3. Visual Quality** | `60 / 30 / <= 5` palette balance; symmetric `x = 540` centering; `Y: 280..1250 px` safe bounds; crisp real photography; zero AI hand/rib glitches. | Asymmetric shift, green UI, mustard text on paper, drop shadows, or warped hands. |
+| **1. Attention** | Named `hook_type` from 6-Hook Matrix; passes Scroll-Stop Test; Frame `0.000 s` opens on active tactile/visual hook; deliberate micro-shift every `1.5` to `3.0 s`; works on mute. | Logo intro, static text wall, unnamed hook, dragging hold, or boring brochure opener. |
+| **2. Clarity & Single-Gaze** | Single-Gaze Motion Law enforced (only spoken element moves inside gaze zone, zero split-gaze dot grids, `<= 120 ms` handoffs); `5` to `8` words max per caption beat; instant understanding of problem and relief. | Split-gaze competing animations, dead finished-state hold `> 120 ms`, crowded screen, or lingering ghost lines. |
+| **3. Visual & Material Quality** | `60 / 30 / <= 5` palette balance; tactile materiality (`2-pass` navy ambient shadow, `1 px` top rim light, nested squircle radii, `1-2%` cotton/slate grain); symmetric `x = 540` centering; `Y: 280..1250 px` safe bounds; appetizing real macro photography; zero AI hand/rib glitches. | Sterile flat PDF boxes, harsh pure-black drop shadows, neon glows, asymmetric shift, green UI, mustard text on paper, or warped hands. |
 | **4. Editing & Audio** | `drawCurtainWipe` or hard beat cuts; `+-1 frame` SFX sync; intentional silence breath; `-14.00 LUFS` / `< -1.0 dBTP`; commercial-safe voice. | Muddy RGB crossfade, thin synth beat, free-tier voice rotation, or loud clipping. |
-| **5. Brand Consistency** | Lowercase `2bazar.az`; `Onest 400/500/600`; zero banned separators (`U+00B7`, `U+2022`, `U+2014`, `U+2013`, pipe); natural Baku AZ; respects sellers; correct `brand` vs `native` ending. | `2Bazar` UI header, `Sizə gələn bazar` end card, Turkish/corporate leaks, or fruit imagery. |
+| **5. Brand Consistency** | Lowercase `2bazar.az`; `Onest 400/500/600`; zero banned separators (`U+00B7`, `U+2022`, `U+2014`, `U+2013`, pipe); passes `v3.0.1` copy guard (zero AI-sounding price labels); natural Baku AZ; respects sellers; correct `brand` vs `native` ending. | `2Bazar` UI header, banned price labels, `Sizə gələn bazar` end card, Turkish/corporate leaks, or fruit imagery. |
 | **6. Commercial Effectiveness & Truth** | Zero invented AZN prices, fake `%` stats, or unverified delivery times; clear real-world benefit; honest external-NLE boundary. | Unpolled `85/15` claim presented as fact, fake discount, or misleading promise. |
 
 ### Worked Rejection Example (Why Polished-Looking Ads Still Fail)
@@ -431,15 +449,15 @@ Every ad must score **PASS** across all six gates before delivery or publication
 
 ## 18. DOCUMENT GOVERNANCE & FUTURE EXPANSION
 
-- **Authoritative Scope:** `brand-kit/tokens.json` (`v2.3.1 LOCKED`) is the machine-readable source of truth for numeric tokens (hex codes, spacing, safe zones, spring math). `brand-kit/BRAND_AND_ADVERTISING_GUIDELINES.md` (`v3.0.0`) is the authoritative creative, strategic, copy, and advertising doctrine.
+- **Authoritative Scope:** `brand-kit/tokens.json` (`v2.4.0 LOCKED`) is the machine-readable source of truth for numeric tokens (hex codes, tactile elevation/rim/squircle/grain tokens, spacing, safe zones, spring math). `brand-kit/BRAND_AND_ADVERTISING_GUIDELINES.md` (`v3.1.0`) is the authoritative creative, strategic, copy, and advertising doctrine.
 - **Semantic Versioning (`v3.x.x`):**
   - `MAJOR` (`4.0.0`): Fundamental brand positioning, palette architecture, or permanent tagline changes.
-  - `MINOR` (`3.1.0`): New category playbooks, verified post-launch proof points, or new platform specs.
-  - `PATCH` (`3.0.1`): Clarifications, added storyboard examples, or tightened QC checks.
-- **Single-Owner Sync Rule:** Any update to brand or advertising rules MUST be synced in one pass across `brand-kit/BRAND_AND_ADVERTISING_GUIDELINES.md`, `brand-kit/llms.txt`, `DESIGN.md`, `.agents/skills/2bazar-ad-factory/SKILL.md`, and the public `/brand` kit (`src/app/brand/page.tsx`, `public/brand/`, `public/llms.txt`, and `public-brand-repo/`).
+  - `MINOR` (`3.1.0`): Tactile materiality upgrade, Single-Gaze Motion Law, 6-Hook Matrix, category playbooks, or new platform specs.
+  - `PATCH` (`3.0.1`): Clarifications, copy bans, added storyboard examples, or tightened QC checks.
+- **Single-Owner Sync Rule:** Any update to brand or advertising rules MUST be synced in one pass across `brand-kit/BRAND_AND_ADVERTISING_GUIDELINES.md`, `brand-kit/llms.txt`, `DESIGN.md`, `.agents/skills/2bazar-ad-factory/SKILL.md`, and the public `/brand` kit (`src/app/brand/page.tsx`, `src/app/llms.txt/route.ts`, `public/brand/`, `public/llms.txt`, and the standalone `2bazar-brand` public mirror repo).
 - **Planned Expansion Slots (Post-Launch):**
   1. Category playbooks (`Elektronika`, kitchenware, seasonal home essentials) once catalog breadth expands.
   2. Finalized delivery windows, return policies, and verified post-launch operational metrics.
-  3. Performance feedback loop wired to `content-loop/analytics_log.csv` (hold rate, skip rate, sends per reach).
+  3. Lightweight manual performance tracking in `content-loop/analytics_log.csv` (`hook_type`, `hold_1s_pct`, `hold_3s_pct`, `skip_rate_pct`, sends per reach).
   4. Full `EN` and `RU` localized voice and caption adaptation sheets.
   5. Real filmed Baku B-roll and approved vendor-consent visual library.
